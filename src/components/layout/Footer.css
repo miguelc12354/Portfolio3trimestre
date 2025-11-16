@@ -1,0 +1,36 @@
+/* ============================================
+   FOOTER - Rodapé
+   ============================================ */
+
+.footer {
+	background-color: var(--bg-primary);
+	border-top: 1px solid var(--border-subtle);
+	padding: var(--space-8) var(--space-6);
+	margin-top: auto;
+	width: 100vw;
+}
+
+.footer-container {
+	max-width: 1200px;
+	margin: 0 auto;
+	text-align: center;
+}
+
+.footer-text {
+	font-size: var(--text-sm);
+	color: var(--text-primary);
+	opacity: 0.7;
+	margin: 0;
+}
+
+/* ========== RESPONSIVE ========== */
+
+@media (max-width: 768px) {
+	.footer {
+		padding: var(--space-6) var(--space-4);
+	}
+
+	.footer-text {
+		font-size: var(--text-xs);
+	}
+}

@@ -1,0 +1,95 @@
+
+:root {
+	/* ========== CORES PRINCIPAIS ========== */
+	--bg-primary: #2c2e33;
+	--text-primary: #eee5da;
+
+	/* ========== CORES DE BADGES ========== */
+	--badge-hab: #4a90e2;
+	--badge-comp: #e24a4a;
+
+	/* ========== CORES DE ACENTO ========== */
+	--accent-hover: rgba(238, 229, 218, 0.1);
+	--border-subtle: rgba(238, 229, 218, 0.15);
+
+	/* ========== OPACIDADES PARA EFEITO CUTOUT ========== */
+	--bg-overlay-light: rgba(44, 46, 51, 0.85);
+	--bg-overlay-heavy: rgba(44, 46, 51, 0.95);
+
+	/* ========== TIPOGRAFIA ========== */
+	/* Fontes */
+	--font-primary: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+	--font-mono: "Fira Code", "Courier New", monospace;
+
+	/* Tamanhos */
+	--text-xs: 0.75rem; /* 12px */
+	--text-sm: 0.875rem; /* 14px */
+	--text-base: 1rem; /* 16px */
+	--text-lg: 1.125rem; /* 18px */
+	--text-xl: 1.25rem; /* 20px */
+	--text-2xl: 1.5rem; /* 24px */
+	--text-3xl: 1.875rem; /* 30px */
+	--text-4xl: 2.25rem; /* 36px */
+	--text-5xl: 3rem; /* 48px */
+
+	/* Pesos */
+	--font-normal: 400;
+	--font-medium: 500;
+	--font-semibold: 600;
+	--font-bold: 700;
+
+	/* ========== ESPAÇAMENTO ========== */
+	--space-1: 0.25rem; /* 4px */
+	--space-2: 0.5rem; /* 8px */
+	--space-3: 0.75rem; /* 12px */
+	--space-4: 1rem; /* 16px */
+	--space-5: 1.25rem; /* 20px */
+	--space-6: 1.5rem; /* 24px */
+	--space-8: 2rem; /* 32px */
+	--space-10: 2.5rem; /* 40px */
+	--space-12: 3rem; /* 48px */
+	--space-16: 4rem; /* 64px */
+	--space-20: 5rem; /* 80px */
+
+	/* ========== TRANSIÇÕES ========== */
+	--transition-fast: 150ms ease;
+	--transition-base: 250ms ease;
+	--transition-slow: 350ms ease;
+
+	/* Easing functions */
+	--ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+	--ease-out: cubic-bezier(0, 0, 0.2, 1);
+	--ease-in: cubic-bezier(0.4, 0, 1, 1);
+
+	/* ========== BORDER RADIUS ========== */
+	--radius-sm: 0.375rem; /* 6px */
+	--radius-md: 0.5rem; /* 8px */
+	--radius-lg: 0.75rem; /* 12px */
+	--radius-xl: 1rem; /* 16px */
+	--radius-full: 9999px;
+
+	/* ========== SHADOWS ========== */
+	--shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+	--shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+	--shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+	--shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.6);
+
+	/* ========== BREAKPOINTS ========== */
+	--breakpoint-sm: 640px;
+	--breakpoint-md: 768px;
+	--breakpoint-lg: 1024px;
+	--breakpoint-xl: 1280px;
+	--breakpoint-2xl: 1536px;
+
+	/* ========== Z-INDEX LAYERS ========== */
+	--z-background: 0;
+	--z-content: 1;
+	--z-header: 10;
+	--z-modal: 100;
+	--z-tooltip: 1000;
+
+	/* ========== ACESSIBILIDADE ========== */
+	--focus-ring: var(--text-primary);
+	--focus-ring-offset: 2px;
+}
+

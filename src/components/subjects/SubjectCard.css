@@ -1,0 +1,103 @@
+/* ============================================
+   SUBJECT CARD - Card de Matéria
+   ============================================ */
+
+.subject-card {
+	background: var(--bg-overlay-light);
+	border: 1px solid var(--border-subtle);
+	border-radius: var(--radius-xl);
+	padding: var(--space-8);
+	cursor: pointer;
+	transition: all var(--transition-base) var(--ease-out);
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+	min-height: 200px;
+	position: relative;
+	overflow: hidden;
+}
+
+/* Hover Effect - Elevação e brilho */
+.subject-card:hover {
+	transform: translateY(-4px);
+	box-shadow: var(--shadow-lg);
+	background: var(--bg-overlay-heavy);
+	border-color: var(--text-primary);
+}
+
+.subject-card:active {
+	transform: translateY(-2px);
+}
+
+.subject-card:focus-visible {
+	outline: 2px solid var(--text-primary);
+	outline-offset: 2px;
+	border-color: var(--text-primary);
+}
+
+/* Ícone da matéria */
+.subject-card__icon {
+	font-size: var(--text-5xl);
+	margin-bottom: var(--space-4);
+	display: block;
+	transition: transform var(--transition-base) var(--ease-out);
+}
+
+.subject-card:hover .subject-card__icon {
+	transform: scale(1.1);
+}
+
+/* Nome da matéria */
+.subject-card__name {
+	font-size: var(--text-xl);
+	font-weight: var(--font-semibold);
+	color: var(--text-primary);
+	margin: 0;
+	margin-bottom: var(--space-2);
+}
+
+/* Indicador de sub-matérias */
+.subject-card__indicator {
+	display: inline-block;
+	font-size: var(--text-sm);
+	color: var(--text-primary);
+	background: var(--accent-hover);
+	padding: var(--space-2) var(--space-4);
+	border-radius: var(--radius-full);
+	margin-top: var(--space-3);
+	border: 1px solid var(--border-subtle);
+	transition: all var(--transition-fast);
+}
+
+.subject-card:hover .subject-card__indicator {
+	background: var(--badge-hab);
+	color: var(--bg-primary);
+	border-color: var(--badge-hab);
+}
+
+/* ========== RESPONSIVIDADE ========== */
+
+/* Mobile (< 640px) */
+@media (max-width: 639px) {
+	.subject-card {
+		min-height: 180px;
+		padding: var(--space-6);
+	}
+
+	.subject-card__icon {
+		font-size: var(--text-4xl);
+	}
+
+	.subject-card__name {
+		font-size: var(--text-lg);
+	}
+}
+
+/* Tablet (640px - 1024px) */
+@media (min-width: 640px) and (max-width: 1023px) {
+	.subject-card {
+		min-height: 190px;
+	}
+}

@@ -1,0 +1,137 @@
+/* ============================================
+   CERTIFICATES SECTION - Seção de certificados
+   ============================================ */
+
+.certificates-section {
+	width: 100vw;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: var(--space-16) var(--space-8);
+	background-color: var(--bg-primary);
+}
+
+.certificates-container {
+	max-width: 1200px;
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.certificates-title {
+	font-size: var(--text-4xl);
+	font-weight: var(--font-bold);
+	color: var(--text-primary);
+	text-align: center;
+	margin: 0 0 var(--space-12) 0;
+	padding-top: var(--space-8);
+}
+
+.certificates-grid {
+	width: 100%;
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+	gap: var(--space-6);
+}
+
+.certificate-card {
+	background-color: var(--bg-secondary);
+	border-radius: var(--radius-lg);
+	border: 1px solid var(--border-subtle);
+	overflow: hidden;
+	transition: transform 0.3s var(--ease-out), box-shadow 0.3s var(--ease-out);
+}
+
+.certificate-card:hover {
+	transform: translateY(-4px);
+	box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+}
+
+.certificate-image-wrapper {
+	width: 100%;
+	height: 200px;
+	overflow: hidden;
+	background-color: var(--bg-tertiary);
+	position: relative;
+}
+
+.certificate-image {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	transition: transform 0.3s var(--ease-out);
+}
+
+.certificate-card:hover .certificate-image {
+	transform: scale(1.05);
+}
+
+.certificate-content {
+	padding: var(--space-6);
+}
+
+.certificate-title {
+	font-size: var(--text-xl);
+	font-weight: var(--font-semibold);
+	color: var(--text-primary);
+	margin: 0 0 var(--space-2) 0;
+	line-height: 1.3;
+}
+
+.certificate-issuer {
+	font-size: var(--text-base);
+	color: var(--text-primary);
+	opacity: 0.8;
+	margin: 0 0 var(--space-2) 0;
+}
+
+.certificate-date {
+	font-size: var(--text-sm);
+	color: var(--text-primary);
+	opacity: 0.6;
+	margin: 0 0 var(--space-4) 0;
+}
+
+.certificate-link {
+	display: inline-flex;
+	align-items: center;
+	padding: var(--space-2) var(--space-4);
+	background-color: var(--primary);
+	color: white;
+	text-decoration: none;
+	border-radius: var(--radius-md);
+	font-size: var(--text-sm);
+	font-weight: var(--font-medium);
+	transition: background-color 0.2s var(--ease-out), transform 0.2s var(--ease-out);
+}
+
+.certificate-link:hover {
+	background-color: var(--primary-hover);
+	transform: translateY(-2px);
+}
+
+/* ========== RESPONSIVE ========== */
+
+@media (max-width: 768px) {
+	.certificates-section {
+		padding: var(--space-12) var(--space-4);
+	}
+
+	.certificates-title {
+		font-size: var(--text-2xl);
+		padding-top: var(--space-4);
+		margin-bottom: var(--space-8);
+	}
+
+	.certificates-grid {
+		grid-template-columns: 1fr;
+		gap: var(--space-4);
+	}
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+	.certificates-title {
+		font-size: var(--text-3xl);
+	}
+}

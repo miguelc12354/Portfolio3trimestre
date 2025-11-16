@@ -1,0 +1,173 @@
+.subject-detail-page {
+	width: 100%;
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+}
+
+/* Hero Section */
+.subject-hero {
+	min-height: 100vh;
+	width: 100vw;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	padding: var(--space-8);
+}
+
+.subject-hero-title {
+	font-size: 4rem;
+	font-weight: var(--font-bold);
+	color: var(--text-primary);
+	text-align: center;
+	margin: 0 0 var(--space-4) 0;
+	animation: fadeInUp 0.8s var(--ease-out);
+}
+
+.subject-hero-subtitle {
+	font-size: var(--text-xl);
+	color: var(--text-primary);
+	text-align: center;
+	margin: 0;
+	opacity: 0.8;
+	animation: fadeInUp 0.8s var(--ease-out);
+	animation-delay: 0.2s;
+	animation-fill-mode: backwards;
+}
+
+/* Content Section */
+.subject-content {
+	width: 100vw;
+	padding: var(--space-16) var(--space-8);
+	background-color: var(--bg-primary);
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: flex-start;
+}
+
+.subject-content-title {
+	font-size: var(--text-4xl);
+	font-weight: var(--font-bold);
+	color: var(--text-primary);
+	text-align: center;
+	margin: 0 0 var(--space-12) 0;
+	padding-top: var(--space-8);
+}
+
+@keyframes fadeInUp {
+	from {
+		opacity: 0;
+		transform: translateY(30px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+/* Sub-matérias Grid */
+.subsubjects-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+	gap: var(--space-6);
+	max-width: 1200px;
+	margin: 0 auto;
+}
+
+.subsubject-card {
+	background: var(--bg-overlay-light);
+	border: 1px solid var(--border-subtle);
+	border-radius: var(--radius-xl);
+	padding: var(--space-8);
+	text-align: center;
+	cursor: pointer;
+	transition: all var(--transition-base);
+	backdrop-filter: blur(10px);
+}
+
+.subsubject-card:hover {
+	transform: translateY(-4px);
+	box-shadow: var(--shadow-lg);
+	background: var(--bg-overlay-heavy);
+}
+
+.subsubject-name {
+	font-size: var(--text-2xl);
+	font-weight: var(--font-semibold);
+	color: var(--text-primary);
+}
+
+/* Trimestres - agora gerenciados por TrimesterContainer e TrimesterSection */
+
+/* Error message */
+.error-message {
+	text-align: center;
+	padding: var(--space-16);
+}
+
+.error-message h1 {
+	font-size: var(--text-3xl);
+	color: var(--text-primary);
+	margin-bottom: var(--space-6);
+}
+
+.error-message button {
+	background: var(--badge-hab);
+	color: white;
+	border: none;
+	padding: var(--space-3) var(--space-6);
+	border-radius: var(--radius-lg);
+	font-size: var(--text-base);
+	cursor: pointer;
+	transition: all var(--transition-base);
+}
+
+.error-message button:hover {
+	transform: translateY(-2px);
+	box-shadow: var(--shadow-md);
+}
+
+/* Responsividade */
+@media (max-width: 639px) {
+	.subject-hero {
+		padding: var(--space-6);
+	}
+
+	.subject-hero-title {
+		font-size: 2.5rem;
+	}
+
+	.subject-hero-subtitle {
+		font-size: var(--text-base);
+	}
+
+	.subject-content {
+		padding: var(--space-8) var(--space-4);
+	}
+
+	.subject-content-title {
+		font-size: var(--text-2xl);
+		padding-top: var(--space-4);
+		margin-bottom: var(--space-8);
+	}
+
+	.subsubjects-grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+@media (min-width: 640px) and (max-width: 1023px) {
+	.subject-hero-title {
+		font-size: 3.5rem;
+	}
+
+	.subject-content {
+		padding: var(--space-10) var(--space-6);
+	}
+
+	.subject-content-title {
+		font-size: var(--text-3xl);
+	}
+}

@@ -1,0 +1,20 @@
+.nav-link {
+	color: var(--text-primary);
+	text-decoration: none;
+	font-size: var(--text-base);
+	font-weight: var(--font-medium);
+	padding: var(--space-2) var(--space-4);
+	border-radius: var(--radius-md);
+	transition: background-color var(--transition-base), color var(--transition-base);
+	display: inline-block;
+}
+
+.nav-link:hover {
+	background-color: var(--accent-hover);
+	color: var(--text-primary);
+}
+
+.nav-link:focus-visible {
+	outline: 2px solid var(--text-primary);
+	outline-offset: 2px;
+}

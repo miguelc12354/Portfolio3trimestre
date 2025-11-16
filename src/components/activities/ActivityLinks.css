@@ -1,0 +1,83 @@
+/* ActivityLinks - Links da atividade com ícones */
+
+.activity-links {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--space-3);
+	margin-top: auto;
+	padding-top: var(--space-4);
+	border-top: 1px solid var(--border-subtle);
+}
+
+.activity-link {
+	color: var(--text-primary);
+	text-decoration: none;
+	font-size: var(--text-sm);
+	font-weight: var(--font-medium);
+	padding: var(--space-2) var(--space-4);
+	border: 1px solid var(--border-subtle);
+	border-radius: var(--radius-md);
+	transition: all var(--transition-fast);
+	display: inline-flex;
+	align-items: center;
+	gap: var(--space-2);
+	position: relative;
+}
+
+.activity-link:hover {
+	background: var(--accent-hover);
+	border-color: var(--text-primary);
+	transform: translateY(-1px);
+}
+
+/* Hover underline effect */
+.activity-link-label {
+	position: relative;
+}
+
+.activity-link-label::after {
+	content: "";
+	position: absolute;
+	bottom: -2px;
+	left: 0;
+	width: 0;
+	height: 1px;
+	background-color: var(--text-primary);
+	transition: width var(--transition-fast);
+}
+
+.activity-link:hover .activity-link-label::after {
+	width: 100%;
+}
+
+.activity-link:focus-visible {
+	outline: 2px solid var(--text-primary);
+	outline-offset: 2px;
+	border-color: var(--text-primary);
+}
+
+.activity-link-icon {
+	font-size: var(--text-xs);
+	opacity: 0.8;
+	transition: opacity var(--transition-fast);
+}
+
+.activity-link:hover .activity-link-icon {
+	opacity: 1;
+}
+
+/* Responsividade */
+@media (max-width: 640px) {
+	.activity-links {
+		gap: var(--space-2);
+	}
+
+	.activity-link {
+		font-size: var(--text-xs);
+		padding: var(--space-1) var(--space-3);
+	}
+
+	.activity-link-icon {
+		font-size: 10px;
+	}
+}

@@ -1,0 +1,35 @@
+.trimester-container {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: var(--space-8);
+	max-width: 1400px;
+	margin: 0 auto;
+	padding: var(--space-8) 0;
+}
+
+.no-trimesters {
+	grid-column: 1 / -1;
+	text-align: center;
+	color: var(--text-primary);
+	opacity: 0.6;
+	font-style: italic;
+	padding: var(--space-16);
+	font-size: var(--text-lg);
+}
+
+/* Tablet: 2 colunas */
+@media (max-width: 1024px) {
+	.trimester-container {
+		grid-template-columns: repeat(2, 1fr);
+		gap: var(--space-6);
+	}
+}
+
+/* Mobile: stack vertical (1 coluna) */
+@media (max-width: 640px) {
+	.trimester-container {
+		grid-template-columns: 1fr;
+		gap: var(--space-6);
+		padding: var(--space-6) 0;
+	}
+}
