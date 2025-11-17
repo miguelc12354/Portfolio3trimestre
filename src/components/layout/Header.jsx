@@ -10,7 +10,7 @@ const Header = ({ navItems }) => {
 		<header className="header">
 			<nav className="header-nav" aria-label="Navegação principal">
 				<Link to="/" className="header-logo" aria-label="Página inicial">
-					<span className="logo-text">MS</span>
+					<span className="logo-text">Home</span>
 				</Link>
 
 				<ul className="nav-list">
