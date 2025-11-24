@@ -324,8 +324,8 @@ export const portfolioData = {
 							],
 							links: [
 								{
-									label: "Relatório Completo",
-									url: "https://docs.google.com/document/exemplo1",
+									label: "Link para o video",
+									url: "https://drive.google.com/file/d/1zROIkaOVVkmxoUv7PqTyMv8rydWJ-n-a/view?usp=sharing",
 								},
 							],
 						},
@@ -383,7 +383,7 @@ export const portfolioData = {
 									type: "comp",
 									description: "",
 								},],
-							links: [
+							links: [	
 								{
 									label: "Apresentação",
 									url: "https://www.canva.com/design/DAGiWmZpJP8/hxXQoaaBmevySG4yHJN04Q/edit",
